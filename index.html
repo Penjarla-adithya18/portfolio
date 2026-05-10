@@ -63,6 +63,58 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero-section">
+        <!-- Animated blobs background (SVG morphing blobs) -->
+        <div class="blob-container" aria-hidden="true">
+            <!-- SVG blob 1 -->
+            <svg class="svg-blob svg-blob--one" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                    <filter id="blur1" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="60" />
+                    </filter>
+                </defs>
+                <path fill="#00b894" fill-opacity="0.16">
+                    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+                        values="M421.5,513Q338,526,258,481.5Q178,437,105,372Q32,307,69,220Q106,133,179.5,93.5Q253,54,327,73.5Q401,93,452.5,145Q504,197,492,269.5Q480,342,421.5,513Z;
+                                M452,487Q392,624,257.5,590Q123,556,86,430Q49,304,116.5,212Q184,120,286.5,86Q389,52,490,96.5Q591,141,558,255.5Q525,370,452,487Z;
+                                M436.5,501Q364,532,262,501.5Q160,471,103,384.5Q46,298,105.5,218Q165,138,243.5,96Q322,54,407,77.5Q492,101,524,188.5Q556,276,436.5,501Z;
+                                M421.5,513Q338,526,258,481.5Q178,437,105,372Q32,307,69,220Q106,133,179.5,93.5Q253,54,327,73.5Q401,93,452.5,145Q504,197,492,269.5Q480,342,421.5,513Z"
+                    />
+                </path>
+                <g filter="url(#blur1)"></g>
+            </svg>
+
+            <!-- SVG blob 2 -->
+            <svg class="svg-blob svg-blob--two" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                    <filter id="blur2" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="72" />
+                    </filter>
+                </defs>
+                <path fill="#0984e3" fill-opacity="0.12">
+                    <animate attributeName="d" dur="16s" repeatCount="indefinite"
+                        values="M595,397Q564,544,431.5,572Q299,600,192,533Q85,466,67.5,349Q50,232,140,149Q230,66,364.5,68Q499,70,584,147Q669,224,640,327Q611,430,595,397Z;
+                                M581.5,403Q636,556,521.5,598.5Q407,641,289.5,596.5Q172,552,98,432.5Q24,313,86,195Q148,77,277.5,60Q407,43,511,121Q615,199,581.5,403Z;
+                                M595,397Q564,544,431.5,572Q299,600,192,533Q85,466,67.5,349Q50,232,140,149Q230,66,364.5,68Q499,70,584,147Q669,224,640,327Q611,430,595,397Z"
+                    />
+                </path>
+            </svg>
+
+            <!-- SVG blob 3 -->
+            <svg class="svg-blob svg-blob--three" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                    <filter id="blur3" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="54" />
+                    </filter>
+                </defs>
+                <path fill="#2d3436" fill-opacity="0.10">
+                    <animate attributeName="d" dur="18s" repeatCount="indefinite"
+                        values="M428.5,505Q338,590,248.5,551Q159,512,117.5,423Q76,334,112,243Q148,152,237,111Q326,70,422,87Q518,104,553,191Q588,278,428.5,505Z;
+                                M466,462Q378,644,240,588Q102,532,82.5,369Q63,206,185,131Q307,56,433,83Q559,110,562,250Q565,390,466,462Z;
+                                M428.5,505Q338,590,248.5,551Q159,512,117.5,423Q76,334,112,243Q148,152,237,111Q326,70,422,87Q518,104,553,191Q588,278,428.5,505Z"
+                    />
+                </path>
+            </svg>
+        </div>
         <div class="container">
             <div class="row">
                 <div class="col-lg-6" data-aos="fade-up">
@@ -78,36 +130,46 @@
         </div>
     </section>
 
+    
+    </section>
+
     <!-- About Section -->
     <section id="about" class="py-5">
         <div class="container">
             <h2 class="text-center section-title" data-aos="fade-up">About Me</h2>
             <div class="row">
                 <div class="col-lg-6" data-aos="fade-right">
-                    <p class="lead">I am a passionate developer with expertise in creating modern web applications. My journey in web development has equipped me with skills in both front-end and back-end technologies.</p>
+                    <p class="lead">Undergraduate IT student with experience in full-stack web development. Skilled in Java, C, and SQL, with hands-on experience building applications using Spring Boot and working with databases.</p>
                     <div class="skills">
-                        <h3 class="mb-3">Skills</h3>
+                        <h3 class="mb-3">Technical Skills</h3>
                         <div class="row">
                             <div class="col-md-6">
-                                <h5 class="mb-2">Programming</h5>
+                                <h5 class="mb-2">Languages</h5>
                                 <ul class="list-unstyled">
-                                    <li>JavaScript</li>
-                                    <li>Python</li>
                                     <li>Java</li>
-                                    <li>PHP</li>
-                                    <li>Data Structures</li>
+                                    <li>C</li>
+                                    <li>Python</li>
+                                    <li>SQL</li>
+                                </ul>
+                                <h5 class="mt-3 mb-2">Web & Frameworks</h5>
+                                <ul class="list-unstyled">
+                                    <li>HTML, CSS, JavaScript</li>
+                                    <li>React, Node.js, Spring Boot</li>
                                 </ul>
                             </div>
                             <div class="col-md-6">
-                                <h5 class="mb-2">Markup Languages</h5>
+                                <h5 class="mb-2">Databases & Cloud</h5>
                                 <ul class="list-unstyled">
-                                    <li>HTML5</li>
-                                    <li>CSS3</li>
+                                    <li>PostgreSQL, MongoDB, Prisma ORM</li>
+                                    <li>AWS</li>
                                 </ul>
-                                <h5 class="mt-3 mb-2">Frameworks & Libraries</h5>
+                                <h5 class="mt-3 mb-2">Machine Learning</h5>
                                 <ul class="list-unstyled">
-                                    <li>React</li>
-                                    <li>Node.js</li>
+                                    <li>TensorFlow, MediaPipe, Model Training, Computer Vision</li>
+                                </ul>
+                                <h5 class="mt-3 mb-2">Core Concepts</h5>
+                                <ul class="list-unstyled">
+                                    <li>Data Structures & Algorithms</li>
                                 </ul>
                             </div>
                         </div>
@@ -129,7 +191,7 @@
                                 <div class="card-body">
                                     <h5 class="card-title">Bachelor of Technology (B.Tech), Information Technology</h5>
                                     <h6 class="card-subtitle mb-2 text-muted">Sagi Rama Krishnam Raju Engineering College, Bhimavaram</h6>
-                                    <p class="card-text">CGPA: 8.2 (Current)</p>
+                                    <p class="card-text">CGPA: 8.21 / 10.0</p>
                                 </div>
                             </div>
                         </div>
@@ -167,11 +229,12 @@
                     <div class="card internship-card mb-4" data-aos="fade-up">
                         <div class="card-body">
                             <h4 class="card-title text-primary">Elevate Labs — Web Development Intern</h4>
+                            <h6 class="card-subtitle mb-1 text-muted">Sept 2023 – Apr 2027</h6>
                             <h6 class="card-subtitle mb-3 text-muted">Full‑stack development, React & Node.js</h6>
                             <ul>
-                                <li>Worked on full-stack development using React, Node.js, and REST APIs.</li>
-                                <li>Implemented optimization techniques to improve website performance.</li>
-                                <li>Collaborated with senior developers and contributed to deployment pipelines and API integrations.</li>
+                                <li>Developed a freelance bidding platform supporting 50+ users and 100+ project listings.</li>
+                                <li>Built and enhanced 8+ core features (project posting, bidding, dashboards) using React and Node.js.</li>
+                                <li>Worked on user interface design, backend logic, and overall application flow.</li>
                             </ul>
                             <p><strong>Certificate:</strong> <a href="https://drive.google.com/file/d/1LukK5OkKFBlSN7gwtuvJqnVGXoXSnQ02/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Certificate</a></p>
                         </div>
@@ -183,9 +246,9 @@
                             <h4 class="card-title text-primary">Eduskills — Web Development Intern</h4>
                             <h6 class="card-subtitle mb-3 text-muted">React.js, Express.js, Node.js</h6>
                             <ul>
-                                <li>Developed responsive interfaces using React.js and Express.js.</li>
-                                <li>Integrated APIs, improved performance, and used Git for version control.</li>
-                                <li>Collaborated on an LMS prototype and wrote deployment documentation.</li>
+                                <li>Developed responsive interfaces and components using React.js and Express.js.</li>
+                                <li>Integrated APIs, improved performance, and managed source control with Git (10+ commits).</li>
+                                <li>Contributed deployment documentation and assisted with LMS prototype development.</li>
                             </ul>
                             <p><strong>Certificate:</strong> <a href="https://drive.google.com/file/d/16UXzyQlJHoXJ_JRAcBS66AYL9v0n_Xda/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Certificate</a></p>
                         </div>
@@ -213,7 +276,7 @@
                 <div class="col-lg-8 text-center">
                     <h2 class="mb-4">Resume</h2>
                     <p class="lead mb-4">Want to know more about my experience and qualifications?</p>
-                    <a href="sresty_resume .pdf" class="btn btn-primary btn-lg" target="_blank">
+                    <a href="Adithya_Resume (18).pdf" class="btn btn-primary btn-lg" target="_blank">
                         <i class="fas fa-file-alt me-2"></i>View Resume
                     </a>
                 </div>
@@ -226,41 +289,57 @@
         <div class="container">
             <h2 class="text-center section-title" data-aos="fade-up">My Projects</h2>
             <div class="row">
-                <!-- AirBoard / Smart Last-Call -->
+                <!-- Last-Mile Delivery Management System -->
                 <div class="col-md-4 mb-4">
                     <div class="card">
-                        <img src="project1.jpeg" class="card-img-top" alt="Smart Last-Call & Navigation System">
                         <div class="card-body">
-                            <h5 class="card-title">AirBoard: Smart Last-Call & Navigation System</h5>
-                            <p class="card-text">Airport-assistance platform with alerts and interactive maps. Reduced passenger wait times by ~15%.</p>
-                            <p class="mb-2"><strong>Tech:</strong> HTML, CSS, JS, Node.js, MySQL</p>
-                            <a href="#" class="btn btn-primary project-learn-more" data-title="AirBoard" data-description="Designed an airport-assistance platform with alerts and interactive maps. Reduced passenger wait times by 15%." data-image="project1.jpeg">Learn More</a>
+                            <h5 class="card-title">Last-Mile Delivery Management System</h5>
+                            <p class="text-muted mb-1">Apr 2025</p>
+                            <p class="card-text">Developed a logistics platform for last-mile deliveries with role-based access control and real-time tracking.</p>
+                            <p class="mb-2"><strong>Role:</strong> Lead Full‑Stack Developer</p>
+                            <p class="mb-2"><strong>Tech:</strong> React, Spring Boot, PostgreSQL, WebSockets, OpenStreetMap, Leaflet</p>
+                            <ul>
+                                <li>Handled 100+ simulated deliveries end-to-end with monitoring dashboards.</li>
+                                <li>Implemented pothole-aware routing using map data, improving ETA accuracy by 25%.</li>
+                                <li>Real-time updates via WebSockets and role-based access controls for drivers, dispatchers, and admins.</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary project-learn-more" data-title="Last-Mile Delivery Management System" data-description="Logistics platform handling 100+ deliveries with pothole-aware routing and real-time WebSocket tracking." data-image="project1.jpeg">Learn More</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Player Interaction Platform -->
+                <!-- Hyperlocal AI Job & Skill Matching System -->
                 <div class="col-md-4 mb-4">
                     <div class="card">
-                        <img src="project2.jpeg" class="card-img-top" alt="Player Interaction Platform">
                         <div class="card-body">
-                            <h5 class="card-title">Player Interaction Platform</h5>
-                            <p class="card-text">Gamer community platform with chat, groups, and collaboration — reached 50+ active users during pilot.</p>
-                            <p class="mb-2"><strong>Tech:</strong> HTML, CSS, JS, Node.js, MongoDB</p>
-                            <a href="#" class="btn btn-primary project-learn-more" data-title="Player Interaction Platform" data-description="Built a gamer community platform with chat, groups, and collaboration." data-image="project2.jpeg">Learn More</a>
+                            <h5 class="card-title">Hyperlocal AI Job & Skill Matching System</h5>
+                            <p class="card-text">AI-powered platform connecting job seekers with nearby employers using location, skills, and availability to surface better matches.</p>
+                            <p class="mb-2"><strong>Role:</strong> Full‑Stack & ML Engineer</p>
+                            <p class="mb-2"><strong>Tech:</strong> Next.js, TypeScript, Supabase, PostgreSQL, pgvector, OpenAI/Gemini</p>
+                            <ul>
+                                <li>Designed a smart matching engine using embeddings for semantic skill matching and faster hiring decisions.</li>
+                                <li>Delivered real-time job alerts over WhatsApp/SMS to increase response rates.</li>
+                                <li>Supported diverse user groups including students, MSMEs, and daily wage workers with geolocation-aware discovery.</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary project-learn-more" data-title="Hyperlocal AI Job & Skill Matching System" data-description="AI-powered matching using embeddings and real-time alerts via WhatsApp/SMS." data-image="project2.jpeg">Learn More</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Freelance Bidding -->
+                <!-- ASL Recognition & Translation System -->
                 <div class="col-md-4 mb-4">
                     <div class="card">
-                        <img src="image.jpeg" class="card-img-top" alt="Freelance Bidding Platform">
                         <div class="card-body">
-                            <h5 class="card-title">Freelance Bidding Platform (Mini Fiverr Clone)</h5>
-                            <p class="card-text">Freelance job bidding system with client/freelancer roles and Stripe test API integration. Tested with 25+ projects.</p>
-                            <p class="mb-2"><strong>Tech:</strong> HTML, CSS, JS, Node.js, Stripe</p>
-                            <a href="#" class="btn btn-primary project-learn-more" data-title="Freelance Bidding Platform" data-description="Developed a freelance job bidding system with client/freelancer roles and payment integration." data-image="project3.jpeg">Learn More</a>
+                            <h5 class="card-title">ASL Recognition & Translation System</h5>
+                            <p class="card-text">Real-time gesture-to-text translation system that converts American Sign Language to text using live camera input.</p>
+                            <p class="mb-2"><strong>Role:</strong> ML Engineer</p>
+                            <p class="mb-2"><strong>Tech:</strong> Python, TensorFlow, MediaPipe, Flask, Streamlit, Flutter</p>
+                            <ul>
+                                <li>Trained deep learning model on 87,000+ hand gesture images for high-accuracy recognition.</li>
+                                <li>Delivered real-time translation with live camera input and low latency inference.</li>
+                                <li>Provided cross-platform UI using Streamlit/Flutter for accessibility testing.</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary project-learn-more" data-title="ASL Recognition & Translation System" data-description="Trained model on 87k+ images to deliver real-time gesture-to-text translation with live camera input." data-image="project3.jpeg">Learn More</a>
                         </div>
                     </div>
                 </div>
@@ -269,6 +348,33 @@
     </section>
 
     <!-- Contact Section -->
+    
+    <!-- Leadership & Achievements -->
+    <section id="leadership" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center section-title" data-aos="fade-up">Leadership & Achievements</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-md-6" data-aos="fade-up">
+                            <h5>Leadership</h5>
+                            <ul>
+                                <li><strong>Executive Body Member</strong>, SRKR Coding Club</li>
+                                <li>Coordinated a C programming workshop for 100+ students (hands-on training and mini-projects).</li>
+                                <li>Organized national-level hackathon <em>HackOverFlow 2K25</em>, managing event coordination and participation.</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up">
+                            <h5>Achievements</h5>
+                            <ul>
+                                <li>Secured <strong>3rd Prize</strong> in Udbhav-2K26 (National Level Hackathon) for an innovative solution.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     <section id="contact" class="py-5">
         <div class="container">
             <h2 class="text-center section-title" data-aos="fade-up">Contact Me</h2>
